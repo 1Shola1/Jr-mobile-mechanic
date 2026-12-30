@@ -1,0 +1,54 @@
+# JR Mobile Mechanic Repair
+
+> Dual-model automotive repair business offering both mobile on-site mechanic visits and physical workshop service in Los Angeles, California.
+
+## Core Contact Information (subject to final owner verification)
+- Phone: (424) 309-4289
+- Email: cota14332@gmail.com
+- Workshop / Business Address: 12209 Berendo Ave, Los Angeles, CA 90044
+- Operating Hours: Unpublished until confirmed by the owner. Visitors should call for current availability.
+
+## Service Model
+- Mobile Mechanic Service: On-site diagnostics, maintenance, and repairs suitable for residential driveways or workplace parking locations.
+- Physical Workshop: Service bay option for repairs requiring lifts, extended teardown, or shop equipment.
+- Online Booking: Customers submit a booking request online with preferred date and time window. All online requests are labeled **Pending Confirmation** until accepted by JR Mobile Mechanic Repair.
+
+## Pricing & Credentials Policy
+- Pricing: Fixed prices are not published online. Estimates and indicative price ranges are provided after reviewing vehicle details and symptoms.
+- Credentials: No unverified certification (such as ASE) or warranty guarantee claims are advertised on this site.
+
+## Listed Service Areas
+- Los Angeles (workshop base)
+- Burbank
+- Alhambra
+- Glendale
+- Universal City
+- West Hollywood
+- Florence-Graham
+- Baldwin Park
+- Norwalk
+- Pasadena
+- Monterey Park
+- Montebello
+- Downey
+
+## Services Offered
+- Engine diagnostics & check-engine light troubleshooting
+- Brake inspection & brake repair
+- Battery testing & replacement
+- Oil changes & routine maintenance
+- Air & cabin filter replacement
+- Steering & suspension repair
+- Air conditioning service
+- Engine & water pump repair
+- Transmission service
+- Tire services
+
+## Key Pages
+- `/` — Overview, mobile & workshop positioning, symptoms guide, service process, service areas, FAQs
+- `/services/` — Complete service directory with mobile/workshop suitability
+- `/service-areas/` — Coverage overview for Los Angeles and 12 listed surrounding areas
+- `/request-service/` — Online booking request form (pending confirmation)
+- `/contact-us/` — Direct phone, email, and workshop location info
+- `/about-us/` — Business overview and transparency notes
+- `/faqs/` — Answers to common service, pricing, and booking questions

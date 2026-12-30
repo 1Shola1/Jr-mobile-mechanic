@@ -1,0 +1,956 @@
+Worked for 1m 1s
+
+### JR Mobile Mechanic Repair — Website Redesign & Development Blueprint
+
+I've reviewed the existing website, its main service and contact information, and the uploaded PageSpeed Insights report.
+
+My recommendation is to rebuild this as a premium, mobile-first automotive service website, with one clear promise:
+
+> Professional mobile mechanic services. We bring the repair to you.
+
+The website should make it easy for someone with a vehicle problem to understand what the mechanic can fix, confirm that their location is covered, and call or request service without hunting through the website.
+
+The visual experience can be cinematic and animated, but conversion comes first. Someone whose car won't start should not have to sit through a 12-second animation to find the phone number.
+
+### 1\. Business information extracted from the existing website
+
+JR Mobile Mechanic Repair
+
+Mobile automotive repair · Los Angeles, California
+
+(424) 309-4289
+
+Published contact number
+
+cota14332@gmail.com
+
+Published email address
+
+12209 Berendo Ave, Los Angeles, CA 90044
+
+Address published on the existing contact page
+
+Published primary services
+
+* Air and cabin filter replacement
+
+* Battery service
+
+* Brake repair
+
+* Oil changes
+
+* Steering and suspension repair
+
+* Engine diagnostics
+
+* Air conditioning
+
+* Transmission
+
+* Tire services
+
+* Engine and water pump repair
+
+    Source: existing [Contact page](https://jrmobilemechanicrepair.com/contact-us/?utm_source=chatgpt.com) and [Services page](https://jrmobilemechanicrepair.com/services/?utm_source=chatgpt.com).
+
+The existing homepage also describes a mobile service unit, transparent estimates, warranty protection, certified technicians and same-day repair availability. Jr mobile mechanic repair +1
+
+### Existing service areas
+
+The website currently lists:
+
+* Burbank
+
+* Alhambra
+
+* Glendale
+
+* Universal City
+
+* West Hollywood
+
+* Florence-Graham
+
+* Baldwin Park
+
+* Norwalk
+
+* Pasadena
+
+* Monterey Park
+
+* Montebello
+
+* Downey
+
+These should be retained only after confirming the mechanic currently travels to each area. Jr mobile mechanic repair +1
+
+### Important content issues to resolve
+
+I found a few inconsistencies that we should not carry into the redesigned website without clarification:
+
+* The business presents itself as a mobile mechanic, but some existing copy describes a physical repair facility, hydraulic lifts, disassembly, paint and refinishing.
+
+* The service list has duplicated or unclear entries, including "Brake" and "Break Repair", and "Dynastic Services".
+
+* The website makes strong claims such as 100% customer satisfaction, 100% first-time fix rate, ASE certification and warranty coverage. These need supporting confirmation.
+
+* The contact address is published, but it is not clear whether customers can visit it or whether it is an administrative/business address.
+
+The new website should be precise about what is actually offered. This is important for customer trust and local SEO.
+
+### 2\. PageSpeed Insights — diagnosis and priorities
+
+Uploaded Lighthouse report
+
+30 December 2026
+
+### 56
+
+Performance
+
+Needs improvement
+
+### 87
+
+Accessibility
+
+Needs improvement
+
+### 96
+
+Best Practices
+
+Strong
+
+### 92
+
+SEO
+
+Strong, with gaps
+
+Important: the uploaded report actually identifies an emulated Moto G Power mobile test at 412 × 823, despite the supplied report URL containing `form_factor=desktop`. Treat these scores as mobile lab results, not desktop results or real-user field measurements. The report also says there is insufficient Chrome User Experience Report data.
+
+### Performance metrics
+
+| Metric                   | Report result | Interpretation               |
+| ------------------------ | ------------- | ---------------------------- |
+| First Contentful Paint   | 4.2s          | Slow initial visual response |
+| Largest Contentful Paint | 9.3s          | Major problem                |
+| Total Blocking Time      | 240ms         | Moderate                     |
+| Cumulative Layout Shift  | 0.014         | Good                         |
+| Speed Index              | 7.2s          | Slow visual completion       |
+
+The biggest problem is not layout instability. It is how long the page takes to display its main content.
+
+### What is causing the performance problem?
+
+The uploaded report identifies several issues.
+
+A. Poor asset caching
+
+The report estimates approximately 3,471 KiB of potential savings from more efficient cache lifetimes. Many first-party assets have no cache lifetime specified.
+
+B. Heavy images and fonts
+
+Some examples from the report:
+
+| Resource                               | Transfer size |
+| -------------------------------------- | ------------- |
+| elementskit.woff font                  | 454 KB        |
+| car-mechanic-work.jpg                  | 345 KB        |
+| auto-mechanic-fixing-car-on-lift...jpg | 253 KB        |
+| image-c-768x280.png                    | 42 KB         |
+
+C. Too many frontend dependencies
+
+The report identifies a large collection of scripts and libraries, including WordPress/Elementor dependencies, booking scripts, FullCalendar, Three.js, multiple Swiper bundles, animation libraries, chart libraries and other add-ons.
+
+We should not reproduce this dependency load in the new website.
+
+D. Additional SEO and AI discoverability warnings
+
+The report also flags:
+
+* A `robots.txt` fetch timeout.
+
+* An `llms.txt` fetch timeout.
+
+* An invalid Agentic Resource Discovery manifest.
+
+* An accessibility tree that is not well-formed.
+
+The `llms.txt` and agent-discovery items should be treated as supplementary discoverability work, not as a substitute for normal search-engine SEO.
+
+### Our performance targets
+
+| Metric            | New website target |
+| ----------------- | ------------------ |
+| Performance score | 90+                |
+| Accessibility     | 95+                |
+| Best Practices    | 95+                |
+| SEO               | 95+                |
+| LCP               | 2.5s or less       |
+| INP               | 200ms or less      |
+| CLS               | 0.1 or less        |
+
+These are engineering targets, not guaranteed scores. We will measure the rebuilt website on both mobile and desktop before launch.
+
+### 3\. Creative direction — automotive engineering meets premium design
+
+![Portfolio | Logo, Branding, Website & App Design Work | Bold Logo Designs](https://images.openai.com/static-rsc-4/hKI3dgQC-bvrT8dBTOtMgr0ejnB8ARH1C4LHscZDKmEAW-W6MdqjBOXI7CD7OpVXOzAw_kxsvme-yJaJSdXbrYYKrckg25zGKNWIpySWXntO62nKfD0pcWW-xKlFmKU0FeXmwkfki2Kr2yEtZKCo7KJR7HWpj9Em9v9i14cGrsM_xMH0Cp_Jb4UjpBsnqN5I?purpose=fullsize)
+
+![Auto Garage Stuttgart | KFZ-Werkstatt & Reifenservice](https://images.openai.com/static-rsc-4/uG9Ckt671-SPpWCiAhkx0wi7ppVv-Mv_5GYSL8pIxPrcfvORaWiKVz50CN596D87Cp0IL5BGBBQBTlM7DzVLiwcqKgRwCRb7C80CARNZzzXHy40XgTMErCU7QAKQsidx30OlIWuu6VfmA67nyMjE97fpwnue6fO9U_H4_2GRaSOgvFnj_vHsrMncK8TnLceN?purpose=fullsize)
+
+![Autovera: Responsive Modern Website Template by Grabui Library — Framer Marketplace](https://images.openai.com/static-rsc-4/TUThmKTNfubS9MTtpPtoQg4id1WDU-0uYOPEIdpLDJyA12uTFkENy_wUjA2PT8wOWEw64YwX6Ek7n1jT2D9MCwUFF4yvv7WSQe0IIoJm2MoAMJl_is34N_kiT0-_-KqRl9-VdvB4UVZKGlXhaVR4a2P0UC9c8qaIOHILMHr_3OPeRxw9rWzKP0NkIuwWqay5?purpose=fullsize)
+
+![HandCar — Auto Repair Service Website UI by Niloy on Dribbble](https://images.openai.com/static-rsc-4/o_9NsOLRxAt258yTmIPpkGd3OsvqGegyGLjhMlqG8jsgP-SGN8iTuuUcBFeHqboLumTV13gjSg2nw0cBJhp43SwKrkQycOvE3kNy14LZbw52CdvvHeO30tqol8x0zQZm_PbjC7s3j6Ludak-0lwMfY0Hsoiy5ED65yFCrsf4baFD08TKCa70NZLyAQ2VMtpz?purpose=fullsize)
+
+I recommend a visual identity that feels like a serious automotive brand rather than a conventional local mechanic template.
+
+### Design concept: Precision in Motion
+
+The website should communicate:
+
+* Technical competence.
+
+* Convenience.
+
+* Reliability.
+
+* Professional workmanship.
+
+* Fast access to help.
+
+### Colour palette
+
+Obsidian
+
+#101214 · Primary background
+
+Graphite
+
+#1E2327 · Cards and panels
+
+Workshop White
+
+#F3F2EE · Main text and light sections
+
+Steel
+
+#A6ADB2 · Secondary text and borders
+
+Signal Orange
+
+#E66B2E · CTAs and interactive elements
+
+Orange should be the action colour, not a colour applied to every heading and icon.
+
+### Typography
+
+I would avoid generic Poppins, Montserrat and Roboto combinations.
+
+My shortlist:
+
+* Headlines: Archivo Black or Druk Wide (subject to licensing). Strong, condensed, mechanical character.
+
+* Body: Neue Montreal or General Sans.
+
+* Technical labels: IBM Plex Mono, used sparingly for service metadata and section numbering.
+
+The combination should give us strong automotive personality without making the site difficult to read.
+
+### Image direction
+
+Use genuine photographs wherever possible:
+
+* The actual mechanic working on a vehicle.
+
+* Diagnostic equipment.
+
+* Battery replacement.
+
+* Brake servicing.
+
+* Engine repairs.
+
+* The mobile service vehicle.
+
+* The mechanic arriving at a customer's location.
+
+Avoid generic dealership photography or AI-generated images that imply a workshop, certification or service capability the business does not actually have.
+
+### 4\. Website structure and sitemap
+
+I would build a multi-page website, with the homepage acting as the main conversion experience.
+
+| Page                | URL                    | Main purpose                               |
+| ------------------- | ---------------------- | ------------------------------------------ |
+| Home                | /                      | Explain the service and generate enquiries |
+| About               | /about-us/             | Build trust and introduce the business     |
+| Services            | /services/             | Present all available repairs              |
+| Individual services | /services/[service]/   | Rank for specific repair searches          |
+| Service areas       | /service-areas/        | Explain geographic coverage                |
+| Location pages      | /service-areas/[city]/ | Local search visibility                    |
+| Contact             | /contact-us/           | Phone, email and enquiry form              |
+| Request service     | /request-service/      | Capture repair requests                    |
+| FAQs                | /faqs/                 | Answer customer questions                  |
+| Privacy policy      | /privacy-policy/       | Privacy information                        |
+
+Preserve the existing URLs wherever possible, especially `/contact-us/`, `/services/` and `/about-us/`. If any URL changes, implement a proper 301 redirect.
+
+### 5\. Homepage — scroll-snapping animated landing page
+
+This is the most important part of the redesign.
+
+I recommend a controlled scroll-snapping experience, where the major sections feel like deliberate scenes. However, we should not force every small section into a full-screen snap. That would become frustrating on mobile and for people using accessibility tools.
+
+### Homepage storyboard
+
+Homepage experience
+
+10 sections
+
+### 01
+
+Hero — The immediate solution
+
+Mobile mechanic positioning, phone number and request-service CTA.
+
+### 02
+
+The mobile advantage
+
+Explain how the mechanic comes to the customer's location.
+
+### 03
+
+Services overview
+
+Clear service categories with links to detailed pages.
+
+### 04
+
+Problem to solution
+
+Common vehicle symptoms and the relevant repair service.
+
+### 05
+
+Why choose JR
+
+Verified qualifications, transparent estimates and warranty information.
+
+### 06
+
+How it works
+
+A simple step-by-step service process.
+
+### 07
+
+Recent repair work
+
+Genuine photos and videos of completed work.
+
+### 08
+
+Service areas
+
+Los Angeles and confirmed surrounding areas.
+
+### 09
+
+Testimonials and FAQs
+
+Customer feedback and useful answers.
+
+### 10
+
+Final conversion
+
+Call, request service or send a message.
+
+### Section 01 — Hero
+
+![Mitos sobre aceite de motor que debes olvidar](https://images.openai.com/static-rsc-4/DhfPfQN-BkHuAomKCjGqd9YKklLcmZIjF7IXrxZevYSccfT5LbKfM0E8qFkMD23jObWEOwlPtrn51PjpI4IwSkCqupl6ZMHwiRhZZq8T8--zV5EXub2T8RhcMeHQalge7qK_e53zP5Q1_23SwdeSTjOd0TjMmqs2w2FD3Xd_7qUHWnFdcFqfPfOwKRxwZOeH?purpose=fullsize)
+
+The hero should immediately communicate what the business does.
+
+Suggested headline:
+
+### CAR TROUBLE? WE COME TO YOU.
+
+Supporting copy:
+
+Professional mobile mechanic services in Los Angeles and surrounding areas. From diagnostics and battery replacement to brake and engine repairs, get expert vehicle care at your location.
+
+Primary CTA: Call (424) 309-4289
+
+Secondary CTA: Request a Service
+
+Small supporting information:
+
+* Mobile auto repair.
+
+* Residential and workplace service, if confirmed.
+
+* Service areas.
+
+* Operating hours, once confirmed.
+
+The phone number should be clickable using a `tel:` link.
+
+The hero image should be an actual mechanic working on a vehicle, with a dark overlay for legibility.
+
+### Section 02 — The mobile advantage
+
+![Call Mechanic to Home | Mobile Mechanic OnSite Melbourne — Book Now | Mobile Mechanic Onsite](https://images.openai.com/static-rsc-4/HpxplzUyDNjqiZrYtjC0lSZ9ylXpJG_8abpSYynoxcENJjnvRDsqL04fJnGBP3fLTYD9YHCQLkh-4epfJfNVK6WrWZ9jsYOTugll091pCavL9U8wKPBD0BYNPwbA1IwGvC83dG5NWOKUHeYcPKqrncCs3d0TPRhio32cGgEpHGkyHMUZ2cwbRWJwI9F3jwNF?purpose=fullsize)
+
+Headline:
+
+YOUR LOCATION. OUR WORKSHOP.
+
+Explain the convenience of receiving vehicle repairs without needing to take the car to a traditional garage.
+
+Three visual points:
+
+* At your home.
+
+* At your workplace.
+
+* At an eligible roadside location.
+
+The third should be included only if roadside repairs are genuinely offered.
+
+### Section 03 — Services
+
+![Mechanical Services | Gessner Auto Tech | Houston](https://images.openai.com/static-rsc-4/eEzma_x7ifk0Ln8R_lELb0tQxcAyYSoHllaX3_fXELTtvqU_071NAKxFHptHST2NFZtyorXOazRTUyzdizv0oxv3FyogyTpnBfP5aLZ7nz6MBS3Xfw-oKWMTBYpHqaLmNpdOgSBZOODaL5Uz-Yk-9g1SIxUJecJ8DtpMPvW0LPyL0bgszjqIcJohpmob_ofb?purpose=fullsize)
+
+![Best Mobile Car Battery Replacement Specialists | AutoGuru](https://images.openai.com/static-rsc-4/mjnm-wH-3yTJ7XHPybApGDlOHPehLA9WMq2a3thyouFBlo99yvypuNc27pKHp3jP9xUUPdV5V2bpn2tPWRJammXiMd_u5GAOrCh7sl3LFPhVZZAGQICLTWqfQU9-vKArcfT4Jf_jbtWR1GeRIgTM8W8krhFcRFvrpeJ6i3URBYgzOLo-ycx8cX4s5vm89jz6?purpose=fullsize)
+
+![Troca de Pastilha de Freio: Preço, Quando Trocar e Guia Completo para Betim | Blog Alim Centro Automotivo](https://images.openai.com/static-rsc-4/YMaSIK2SK6-YtG6QVNKHUK8W6Ty0IVY809tj2sQAs8gEtFp7RCRRV_xR-o4ADw_j_mMGwJLLeNG8pWfab8jLHPHXC3G7UCo2BcKDYjZoLzGFyutSWD8wPSoUnEO8gMolaiMYeojwaYYwhEnH65DU7nQnVFUFQ_PWoDCyZpsE5D0WmBiif9hZlrSTJkMD-yaP?purpose=fullsize)
+
+![Same Day Oil Change in Granger, IA: What to Expect — Shade Tree Auto](https://images.openai.com/static-rsc-4/xcvzL7KsHydbQhSV_GzjktcD3INopRixTYpl22cwPHlRKyos-izILaB4dXi4cHHWkGdO6C4AxD3ZHD1fIIpV0X2aeSUA1gJ3fmUXYiIiIEQ0kLwEW6ZVkcjIueE2fBp9OOrHRabamFMyFAJEPxfE1F-V6LsO-BHLEMelTwAnrac1E-xcmCoy_glhIhm9o3QA?purpose=fullsize)
+
+![Degal Motors | Carros Usados en Clearwater, FL](https://images.openai.com/static-rsc-4/e7eAIUh_qZHhTeQB4IPWydJWxQnQTqPi3fwCTJGt-amj0uC0D00Qnzpw01rp1G9dfp691YUxX4zzsw_GNJcBT9YFrF-rL71J0OlI4p6IF5ef6ET_Nm81t7-rjVud0vT3hUEnKjDpgHdKcS7baFSdRp0X-LBfsoxnntUMBSPYLqviCgymt5zXM17QmQaEDBMF?purpose=fullsize)
+
+![How to Change a Car Battery: Complete Car Battery Replacement Guide](https://images.openai.com/static-rsc-4/Oezjk71AKIDcqrITgSBmmtmf3V3j-iUXdGfwT6H2M4q9sM6nDhhHeS43hxgRV21qKBguatPMpRRVAwYf3QP78uwxFH79Ln5V2cnS_xwesWPSvil09efQkg-bNe1iiN9R516_lbXp39uBVFaNy84qp-CS6dMPrOP8pPLR02AkD9Y1clviNrRWqhywUwg07gzj?purpose=fullsize)
+
+![Best Brake Repairs Kelowna](https://images.openai.com/static-rsc-4/XgfShKAwzN6Zt5Il6yTWZs5H7eJzgTV5b8bYCDU_vPIApndAJ8mBhT6OanyJTF9UG5P7HXZb-3J8q5FoQpqu_TRm71zSGhgSwZFcX4ttPkJI-4aAm6KZ_cTm8mMmaH42B5XWGitz0NQBuZ-_oe3zhUeKztS7fwXsotFZsyVH-plbljLS0ewVZCNl9q3sNDzR?purpose=fullsize)
+
+![Xe ô tô đi bao nhiêu km thì nên thay dầu nhớt?](https://images.openai.com/static-rsc-4/LpLrqXuKvhLySfahprPYnOryjQGLCNswOjkMzfzFfPUzTKfR8lfCfcKZulROufZe4jGIT3oRD0RYyCC9J2jzZhs94OPF5Ac6KWP4WK7naz6sYFCgbWH8WmEijP9rNrqglxfxqqMvHCrb06PTZfEYk6ibHmdkerCFFXSif9W9gnzupLnkyHZjTLbvXUrQuBV4?purpose=fullsize)
+
+Use an editorial service grid rather than a wall of identical cards.
+
+The service categories should be organised into:
+
+| Category               | Services                                 |
+| ---------------------- | ---------------------------------------- |
+| Diagnostics            | Check-engine light, computer diagnostics |
+| Engine                 | Engine repair, water pump repair         |
+| Brakes                 | Brake inspection and brake repair        |
+| Electrical             | Battery testing and replacement          |
+| Maintenance            | Oil change, air and cabin filters        |
+| Suspension             | Steering and suspension repair           |
+| Cooling and comfort    | Air conditioning repair                  |
+| Tires and transmission | Confirm exact supported services         |
+
+Every service should have its own description and dedicated page.
+
+### Section 04 — Symptoms and solutions
+
+This is an important conversion section because customers don't always know the name of the repair they need.
+
+Example:
+
+| What the customer experiences        | Relevant service                    |
+| ------------------------------------ | ----------------------------------- |
+| Car won't start                      | Battery / starting-system diagnosis |
+| Check-engine light                   | Engine diagnostics                  |
+| Grinding when braking                | Brake inspection                    |
+| Engine overheating                   | Cooling system diagnosis            |
+| Unusual steering or suspension noise | Steering and suspension inspection  |
+| AC blowing warm air                  | AC diagnosis and repair             |
+
+Use language customers actually search for, not only technical mechanic terminology.
+
+### Section 05 — Why choose JR?
+
+Use evidence rather than exaggerated promises.
+
+Potential trust points from the current website:
+
+* Transparent estimates.
+
+* Clear communication.
+
+* Professional diagnostics.
+
+* Warranty protection.
+
+* Qualified technicians.
+
+Certification, warranty terms and turnaround claims must be verified before publication.
+
+### Section 06 — How it works
+
+![Best Service Center Near Me | Mobile Mechanics Melbourne — Fast On‑Site Repairs | Mobile Mechanic Onsite](https://images.openai.com/static-rsc-4/xC50E6xwzNzL3gSIRYICrx_TxOuBnCasvvgYY5lU9qQXsU6-IeiM9SV2ZDijQa6DgKdJGFxcHuZvjCJYYF7pDlP0pd56v-hDlcpJkuSa3SUFzHyioomVk7o6ifTNvGckCq0i29MV3KBSS0eq44iT6Qrtrsn3KoSa-zdCK_sWixHVl1awhEXT2LeEAwH2801G?purpose=fullsize)
+
+Use a horizontal animated timeline on desktop and a vertical sequence on mobile.
+
+* Tell us what's wrong
+
+    Call or submit your vehicle problem.
+
+* Share your vehicle details
+
+    Provide the make, model, year and location.
+
+* Receive an estimate
+
+    The mechanic reviews the issue and explains the next steps and costs.
+
+* Confirm your service
+
+    Agree on the scope and appointment.
+
+* Get the repair
+
+    The mechanic comes to the agreed location, if the repair is suitable for mobile service.
+
+### Section 07 — Recent repair work
+
+A genuine project-style gallery of completed repairs.
+
+Each entry could include:
+
+* Repair type.
+
+* Vehicle make and model, with customer permission.
+
+* Short description.
+
+* Before-and-after photos where relevant.
+
+* Optional short video.
+
+This will be particularly useful for establishing credibility.
+
+### Section 08 — Service areas
+
+Use a clear location section with a map and confirmed coverage areas.
+
+Don't create dozens of near-identical location pages filled with repeated keywords. Each local page should have useful, genuinely location-specific information.
+
+### Section 09 — Reviews and FAQs
+
+Show verified customer feedback with the original review source where possible.
+
+Use FAQs to address:
+
+* Do you come to my location?
+
+* What areas do you serve?
+
+* Can you diagnose a check-engine light?
+
+* Do you offer free estimates?
+
+* How does pricing work?
+
+* Can I request same-day service?
+
+* Do you work on my vehicle make and model?
+
+* What happens if the repair cannot be completed on-site?
+
+### Section 10 — Final CTA
+
+JR MOBILE MECHANIC REPAIR
+
+### LET'S GET YOU BACK ON THE ROAD.
+
+Tell us what's happening with your vehicle. We'll help you understand the next step.
+
+### CALL (424) 309-4289
+
+Request a Service
+
+### 6\. Scroll snapping and animation specification
+
+This is where we give the website its cinematic character.
+
+### Desktop behaviour
+
+* Hero enters with a controlled image reveal.
+
+* Headline appears in staggered lines.
+
+* Scroll-snapping sections transition with subtle vertical movement.
+
+* Service cards reveal progressively.
+
+* Repair process animates as the visitor moves through the steps.
+
+* Gallery uses horizontal movement or a controlled carousel.
+
+* Service-area map and final CTA appear with restrained transitions.
+
+### Mobile behaviour
+
+Mobile must be designed separately, not simply squeezed down from desktop.
+
+* No forced full-screen snap on every section.
+
+* Use natural vertical scrolling with occasional snap points.
+
+* Keep the call action visible.
+
+* Keep text readable and buttons easy to tap.
+
+* Reduce animation intensity.
+
+* Defer large media.
+
+* Respect reduced-motion preferences.
+
+### Animation stack
+
+I recommend:
+
+* GSAP and ScrollTrigger for section choreography.
+
+* CSS scroll-snap for controlled section alignment.
+
+* Framer Motion for smaller interface transitions.
+
+* Native CSS transitions for simple hover and focus states.
+
+Avoid loading multiple animation libraries just to achieve effects that CSS can handle.
+
+### 7\. Conversion system — make it easy to request help
+
+The primary goal is to generate qualified calls and service requests.
+
+I would use three persistent conversion actions:
+
+Call now
+
+For urgent enquiries and immediate assistance.
+
+Request service
+
+For customers who want to explain a vehicle problem.
+
+Text / WhatsApp
+
+Only if the business confirms its preferred messaging number and channel.
+
+### Request-service form
+
+The form should be short enough that a stressed customer can complete it.
+
+Recommended fields:
+
+* Full name.
+
+* Phone number.
+
+* Email (optional).
+
+* Vehicle year.
+
+* Vehicle make.
+
+* Vehicle model.
+
+* Service required.
+
+* Description of the problem.
+
+* Customer's service location or ZIP code.
+
+* Preferred appointment date/time.
+
+* Optional photo upload.
+
+After submission:
+
+* Show a clear confirmation.
+
+* Send an enquiry notification to the business.
+
+* Send an acknowledgement to the customer.
+
+* Store the request securely.
+
+* Record the conversion event.
+
+Important: An enquiry is not a confirmed appointment. Only show confirmed booking availability if a real scheduling system is connected.
+
+### 8\. AI SEO and local search architecture
+
+The current site already has a reasonable SEO score, but its AI discoverability diagnostics need attention.
+
+The objective is to make the website understandable to Google, Bing and AI-powered search systems while providing useful answers to real customer questions.
+
+### A. Keyword and content structure
+
+I would organise the site around search intent.
+
+| Search intent | Example topic                       | Target page      |
+| ------------- | ----------------------------------- | ---------------- |
+| Main service  | Mobile mechanic Los Angeles CA      | Homepage         |
+| Diagnostics   | Mobile car diagnostics Los Angeles  | Diagnostics page |
+| Brakes        | Mobile brake repair Los Angeles     | Brake page       |
+| Battery       | Car battery replacement Los Angeles | Battery page     |
+| Engine        | Mobile engine repair Los Angeles    | Engine page      |
+| Maintenance   | Mobile oil change Los Angeles       | Oil-change page  |
+| Local intent  | Mobile mechanic in Pasadena CA      | Pasadena page    |
+| Local intent  | Mobile mechanic in Glendale CA      | Glendale page    |
+
+These are target phrases, not verified search-volume rankings. Keyword research should be completed before finalising the page copy.
+
+### B. Technical SEO
+
+Implement:
+
+* Unique page titles and meta descriptions.
+
+* Descriptive URLs.
+
+* Canonical URLs.
+
+* XML sitemap.
+
+* Robots.txt.
+
+* Open Graph metadata.
+
+* Proper heading hierarchy.
+
+* Compressed and descriptive images.
+
+* Internal links between related services.
+
+* Breadcrumb navigation.
+
+* Fast server-rendered page content.
+
+* Search Console and Bing Webmaster Tools.
+
+### C. Structured data
+
+Use appropriate JSON-LD:
+
+* `AutoRepair` / `LocalBusiness` where supported by the actual business details.
+
+* `Organization`.
+
+* `Service`.
+
+* `BreadcrumbList`.
+
+* `WebSite`.
+
+* `FAQPage` only where the content and current Google eligibility rules support it.
+
+Use one consistent business name, address, phone and service-area configuration. Do not mark the company as a walk-in repair shop if it is mobile-only.
+
+### D. AI search readiness
+
+Create a concise, factual information structure:
+
+* Who is JR Mobile Mechanic Repair?
+
+* What services does it offer?
+
+* Where does it operate?
+
+* How does its mobile repair service work?
+
+* How do customers request assistance?
+
+* What vehicles and repair types are supported?
+
+* What are its business hours?
+
+* What are its estimate and warranty policies?
+
+Also implement:
+
+* A useful `/llms.txt` file.
+
+* A properly configured AI/agent discovery manifest if appropriate.
+
+* An accessible semantic HTML structure.
+
+* Descriptive headings and internal links.
+
+* Consistent business information across public profiles.
+
+These improvements help machines interpret the business, but no AI file or schema markup guarantees that an AI system will recommend it.
+
+### 9\. Technical development architecture
+
+I recommend building this with a lightweight modern stack instead of repeating the existing WordPress/Elementor plugin-heavy structure.
+
+| Layer              | Recommended technology              |
+| ------------------ | ----------------------------------- |
+| Framework          | Next.js                             |
+| Language           | TypeScript                          |
+| Styling            | Tailwind CSS                        |
+| Animation          | GSAP + ScrollTrigger                |
+| Motion             | Framer Motion                       |
+| Forms              | React Hook Form + Zod               |
+| Backend            | Supabase or secure server functions |
+| Email              | Resend                              |
+| Image optimisation | Next/Image                          |
+| Hosting            | Vercel                              |
+| Analytics          | GA4                                 |
+| SEO                | Search Console + structured data    |
+
+A content management system should let the owner update services, FAQs, photos, testimonials, contact details and service areas without a developer.
+
+### Performance engineering
+
+The uploaded report makes this particularly important.
+
+* Convert oversized images to AVIF/WebP.
+
+* Serve responsive image sizes.
+
+* Preload only the actual hero image.
+
+* Use appropriate font subsets and weights.
+
+* Avoid unnecessary icon font libraries.
+
+* Load animation scripts only where needed.
+
+* Lazy-load below-the-fold images and videos.
+
+* Configure long-lived caching for versioned static assets.
+
+* Reduce unused JavaScript and CSS.
+
+* Avoid duplicate libraries.
+
+* Use a lightweight booking integration rather than loading a full calendar application on every page.
+
+### 10\. Migration and content improvements
+
+The redesign should not throw away existing search visibility.
+
+| Existing content    | New website treatment                                   |
+| ------------------- | ------------------------------------------------------- |
+| Homepage            | Rebuild as conversion-focused landing page              |
+| About Us            | Rewrite with verified business story and qualifications |
+| Services            | Organise into clear service categories                  |
+| Individual services | Retain useful URLs and improve content                  |
+| Contact Us          | Rebuild with clear contact and request-service flow     |
+| Booking             | Integrate a real booking or enquiry system              |
+| City pages          | Audit, consolidate and improve useful local pages       |
+| Existing reviews    | Preserve verified testimonials and sources              |
+
+The existing homepage's repair-and-paint workflow should not automatically be migrated as a mobile mechanic service workflow. The actual repair process needs owner confirmation.
+
+### 11\. Project implementation phases
+
+* Phase 1 — Discovery and content verification
+
+    Confirm business details, actual mobile service capabilities, supported vehicles, service area, hours, pricing and warranty.
+
+* Phase 2 — UX and visual design
+
+    Design homepage, service pages, contact flow, responsive navigation, scroll snapping and motion behaviour.
+
+* Phase 3 — Frontend development
+
+    Build responsive pages, service components, animation system, navigation and enquiry experience.
+
+* Phase 4 — Backend and integrations
+
+    Connect forms, notifications, scheduling, content management and analytics.
+
+* Phase 5 — SEO and migration
+
+    Configure metadata, schema, redirects, local landing pages, sitemap, robots and AI discoverability.
+
+* Phase 6 — Testing and launch
+
+    Test conversion flows, responsive layouts, accessibility, performance and search indexing.
+
+### 12\. Details we need from the business owner before finalising the build
+
+There are a few important decisions that cannot safely be inferred from the existing website.
+
+### JR Mobile Mechanic — owner verification
+
+These answers will help us avoid publishing incorrect business information.
+
+1\. Is the business strictly mobile, or does it also accept vehicles at a physical workshop?
+
+Mobile-only — mechanic travels to customers
+
+Mobile service and physical workshop
+
+Workshop-based with limited mobile service
+
+2\. Should we retain the existing service areas?
+
+Yes, all listed areas are currently covered
+
+No, the coverage area needs updating
+
+Need to confirm with the owner
+
+3\. How should customers schedule service?
+
+Submit a service request; owner confirms manually
+
+Book directly using a live availability calendar
+
+Phone calls only
+
+Phone and online booking
+
+4\. What are the business operating hours?
+
+5\. How should pricing be presented?
+
+Request an estimate for all services
+
+Display starting prices
+
+Display price ranges where available
+
+6\. Can we publicly claim ASE certification and warranty protection?
+
+7\. Any additional details or corrections?
+
+Submit business details
+
+### My recommendation for the actual build
+
+I'd use the existing business identity and phone number, but give the website a completely new visual system and content structure.
+
+The priority order should be:
+
+* Make the phone number and service-request action impossible to miss.
+
+* Clearly explain that the mechanic comes to the customer.
+
+* Make the repair services easy to understand.
+
+* Build trust with real work, verified claims and clear estimates.
+
+* Improve mobile performance and local search visibility.
+
+* Add scroll snapping and cinematic animation without sacrificing speed.
+
+The next milestone is the visual design and homepage implementation. Once the owner details are confirmed, we can move into development without inventing business information or building the wrong booking experience.
+
+Useful references: [Existing homepage](https://jrmobilemechanicrepair.com/?utm_source=chatgpt.com) · [Existing services](https://jrmobilemechanicrepair.com/services/?utm_source=chatgpt.com) · [Existing contact page](https://jrmobilemechanicrepair.com/contact-us/?utm_source=chatgpt.com) · [PageSpeed report](https://pagespeed.web.dev/analysis/https-jrmobilemechanicrepair-com-contact-us/9fcitinhk5hb8w0b9ii3lh?form_factor=desktop&utm_source=chatgpt.com).
